@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Data Deletion — BrickField</title>
+  <style>
+    :root {
+      --bg: #f3f5fe;
+      --card: #ffffff;
+      --fg: #1b1938;
+      --muted: #46446b;
+      --border: #dce2f9;
+      --accent: #2484eb;
+      --accent-soft: rgba(36, 132, 235, 0.12);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101626;
+        --card: #1a2036;
+        --fg: #f5f6ff;
+        --muted: #b4bade;
+        --border: #2a3254;
+        --accent: #6ec0ff;
+        --accent-soft: rgba(110, 192, 255, 0.14);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 48px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.62;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 26px;
+      box-shadow: 0 12px 32px rgba(10, 14, 34, 0.08);
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+    }
+    .brand {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 28px;
+      line-height: 1.2;
+    }
+    h2 {
+      margin: 26px 0 8px;
+      font-size: 18px;
+      line-height: 1.3;
+    }
+    p, li {
+      font-size: 15px;
+      color: var(--fg);
+    }
+    .muted {
+      color: var(--muted);
+      font-size: 13.5px;
+      margin: 0;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 14px;
+    }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      background: var(--accent-soft);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+    nav {
+      margin-top: 30px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="brand">BrickField</span>
+      <h1>Delete Your Data</h1>
+      <p class="muted">Effective date: December 26, 2026 · App: BrickField (com.gauravghongde.brickfield)</p>
+    </header>
+    
+      <p>BrickField does not require an account, email, or password. You can delete your data at any time using the steps below:</p>
+
+      <h2>1. Delete Your Public Leaderboard Data (Instant, In-App)</h2>
+      <ol>
+        <li>Open <strong>BrickField</strong>.</li>
+        <li>Tap the <strong>Trophy (Leaderboard)</strong> icon on the Menu screen.</li>
+        <li>Tap <strong>Player Tag</strong>.</li>
+        <li>Toggle off <strong>Join global leaderboard</strong> and tap <strong>Save &amp; Play</strong>.</li>
+      </ol>
+      <p>This immediately sends a deletion request to remove your nickname and score entries from the active Daily and Weekly global leaderboards. Leaderboard scores are also automatically pruned after <strong>14 days</strong>.</p>
+
+      <h2>2. Delete Local App Data</h2>
+      <p>Open Android <strong>Settings → Apps → BrickField → Storage → Clear storage</strong>, or uninstall the app. This removes local high scores, saved board progress, settings, and your local <code>player_id</code>.</p>
+
+      <h2>3. Request Removal of Server Records</h2>
+      <p>If you want us to manually delete any remaining anonymous server record associated with your device (such as trial state), please contact us via <a href="mailto:777gaurav.g7@gmail.com">777gaurav.g7@gmail.com</a>. Note that deleting a purchase token record on our server does <em>not</em> delete your Google Play purchase — you can always restore a paid unlock through Google Play.</p>
+    
+    <nav>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms &amp; Conditions</a>
+      <a href="./delete-data.html">Data Deletion</a>
+    </nav>
+  </main>
+</body>
+</html>
